@@ -1,8 +1,9 @@
 nome = input("Digite seu nome: ").title().strip()
-massa = float(input("Digite sua massa: ").replace(',','.'))
+massa = float(input("Digite sua massa em kg: ").replace(',','.'))
 altura = float(input("Digite sua altura: ").replace(',','.'))
 imc = massa / (altura * altura)
 
+print(f"{nome}, seu IMC é: {imc:.2f}")
 if imc < 18.5:
     print(f"{nome} está no abaixo do peso")
 elif imc < 25:
