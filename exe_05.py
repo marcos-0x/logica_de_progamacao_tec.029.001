@@ -1,5 +1,5 @@
 import os
-usuarios = {}
+usuarios = []
 
 while True:
     os.system('cls')
@@ -9,18 +9,19 @@ while True:
 
     match opcao:
         case '1':
-            usuarios = {
-            'nome' = input('Informe seu nome: '),
-            'idade' = int(input('Informe sua idade: ')),
-            'email' = input('informe seu email: '),
-            'cpf' = input('Informe seu cpf: ')
+            usuario = {
+            'nome': input('Informe seu nome: '),
+            'idade': int(input('Informe sua idade: ')),
+            'email': input('informe seu email: '),
+            'cpf': input('Informe seu cpf: ')
             }
-            usuarios.append(usuarios)
+            usuarios.append(usuario)
         case '2':
             for usuario in usuarios: 
-                print(usuarios[nome])
-                print(usuarios[idade])
-                print(usuarios[email])
-                print(usuarios[cpf])
+                print('================')
+                print(f"Nome: {usuario['nome']}")
+                print(f"Idade: {usuario['idade']}")
+                print(f"Email {usuario['email']}")
+                print(f"CPF: {usuario['cpf']}")
+                print('================')
             break
-        
