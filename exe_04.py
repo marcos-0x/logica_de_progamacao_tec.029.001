@@ -1,6 +1,7 @@
 import os
 
 nomes = []
+
 os.system('cls')
 while True:
     print("1 -  Inserir novo nome ")
